@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7ff;
+    text-align: center;
+}
+
+.contenedor {
+    width: 420px;
+    margin: 50px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #d35400;
+}
+
+input, select {
+    width: 85%;
+    padding: 10px;
+    margin: 8px 0;
+    font-size: 16px;
+    border: 1px solid #888;
+    border-radius: 6px;
+}
+
+button {
+    padding: 10px 18px;
+    margin: 6px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#btnAgregar {
+    background: #28a745;
+    color: white;
+}
+
+#btnRetirar {
+    background: #c0392b;
+    color: white;
+}
+
+table {
+    width: 100%;
+    margin-top: 12px;
+    border-collapse: collapse;
+}
+
+th, td {
+    border-bottom: 1px solid #ccc;
+    padding: 6px;
+}
+
+tr:hover {
+    background: #f2f2f2;
+}
